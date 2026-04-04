@@ -45,7 +45,7 @@
     "sass-loader": "7.0.1",
     "semantic-ui-react": "0.81.1",
     "validator": "10.2.0",
-    "webpack": "4.27.1"
+    "webpack": "5.105.4"
   },
   "devDependencies": {
     "babel-cli": "6.24.1",
@@ -56,7 +56,7 @@
     "babel-polyfill": "6.26.0",
     "babel-preset-env": "1.5.2",
     "babel-preset-react": "6.24.1",
-    "copy-webpack-plugin": "^4.6.0",
+    "copy-webpack-plugin": "^14.0.0",
     "dotenv": "6.0.0",
     "enzyme": "3.0.0",
     "enzyme-adapter-react-16": "1.0.0",
